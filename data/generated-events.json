@@ -3,7 +3,7 @@
   "source": "https://api.wikimedia.org/feed/v1/wikipedia/en/onthisday/all",
   "status": "ok",
   "caveat": "本数据集只用于静态日期页的文本补充：条目没有经纬度，不生成事件页/地点页，也不进入地球点位层。",
-  "eventCount": 20003,
+  "eventCount": 20023,
   "daysWithEvents": 366,
   "events": [
     {
@@ -1652,7 +1652,7 @@
       "year": 1833,
       "title": "Captain James Onslow, in the Clio, reasserts British sovereignty over the Falkland Islands.",
       "description": "",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Reassertion_of_British_sovereignty_over_the_Falkland_Islands_(1833)"
+      "sourceUrl": "https://en.wikipedia.org/wiki/British_Re-occupation_of_the_Falkland_Islands_(1833)"
     },
     {
       "m": 1,
@@ -10314,9 +10314,9 @@
       "m": 1,
       "d": 25,
       "year": 1917,
-      "title": "Sinking of the SS Laurentic after hitting two German mines off the coast of northwest Ireland.",
+      "title": "World War I: British merchant cruiser HMS Laurentic, carrying 3,211 gold bars to Canada, sinks after hitting two mines off Lough Swilly in northwest Ireland with the loss of 354 of her 475 complement. A salvage operation for the gold began ",
       "description": "",
-      "sourceUrl": "https://en.wikipedia.org/wiki/SS_Laurentic_(1908)"
+      "sourceUrl": "https://en.wikipedia.org/wiki/World_War_I"
     },
     {
       "m": 1,
@@ -15169,6 +15169,14 @@
     {
       "m": 2,
       "d": 6,
+      "year": 1922,
+      "title": "Cardinal Achille Ratti is elected Pope and takes the name Pius XI.",
+      "description": "",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Cardinal_(Catholic_Church)"
+    },
+    {
+      "m": 2,
+      "d": 6,
       "year": 1919,
       "title": "The five-day Seattle General Strike begins, as more than 65,000 workers in the city of Seattle, Washington, walk off the job.",
       "description": "",
@@ -15901,6 +15909,14 @@
       "title": "The first state execution in the United States by gas chamber takes place in Nevada.",
       "description": "",
       "sourceUrl": "https://en.wikipedia.org/wiki/Capital_punishment_in_the_United_States"
+    },
+    {
+      "m": 2,
+      "d": 8,
+      "year": 1912,
+      "title": "In Berlin, the British Secretary of State for War, Richard Haldane, 1st Viscount Haldane, begins talks aimed at easing the naval rivalry — the mission ended without any useful results, as the objectives of both sides were incompatible.",
+      "description": "",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Richard_Haldane%2C_1st_Viscount_Haldane"
     },
     {
       "m": 2,
@@ -17074,7 +17090,7 @@
       "m": 2,
       "d": 11,
       "year": 1929,
-      "title": "The Kingdom of Italy and the Vatican sign the Lateran Treaty.",
+      "title": "The Kingdom of Italy and the Holy See sign the Lateran Treaty which established Vatican City as a sovereign state.",
       "description": "",
       "sourceUrl": "https://en.wikipedia.org/wiki/Kingdom_of_Italy"
     },
@@ -17317,14 +17333,6 @@
       "title": "Colgan Air Flight 3407 crashes into a house in Clarence Center, New York while on approach to Buffalo Niagara International Airport, killing all 49 on board and one on the ground.",
       "description": "",
       "sourceUrl": "https://en.wikipedia.org/wiki/Colgan_Air_Flight_3407"
-    },
-    {
-      "m": 2,
-      "d": 12,
-      "year": 2004,
-      "title": "The city of San Francisco begins issuing marriage licenses to same-sex couples in response to a directive from Mayor Gavin Newsom.",
-      "description": "",
-      "sourceUrl": "https://en.wikipedia.org/wiki/San_Francisco"
     },
     {
       "m": 2,
@@ -20921,6 +20929,14 @@
     {
       "m": 2,
       "d": 20,
+      "year": 1878,
+      "title": "Cardinal Gioacchino Pecci is elected Pope and takes the name Leo XIII.",
+      "description": "",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Cardinal_(Catholic_Church)"
+    },
+    {
+      "m": 2,
+      "d": 20,
       "year": 1877,
       "title": "Tchaikovsky's ballet Swan Lake receives its premiere at the Bolshoi Theatre in Moscow.",
       "description": "",
@@ -21642,7 +21658,7 @@
       "m": 2,
       "d": 22,
       "year": 1921,
-      "title": "After Russian forces under Baron Roman von Ungern-Sternberg drive the Chinese out, the Bogd Khan is reinstalled as the emperor of Mongolia.[citation needed]",
+      "title": "After Russian forces under Baron Roman von Ungern-Sternberg drive the Chinese out, the Bogd Khan is reinstalled as the emperor of Mongolia.[citation needed ]",
       "description": "",
       "sourceUrl": "https://en.wikipedia.org/wiki/Roman_von_Ungern-Sternberg"
     },
@@ -29170,9 +29186,9 @@
       "m": 3,
       "d": 13,
       "year": 2013,
-      "title": "The 2013 papal conclave elects Cardinal Jorge Mario Bergoglio taking the name Pope Francis as the 266th Pope of the Catholic Church.",
+      "title": "Cardinal Jorge Mario Bergoglio is elected Pope and takes the name Francis.",
       "description": "",
-      "sourceUrl": "https://en.wikipedia.org/wiki/2013_conclave"
+      "sourceUrl": "https://en.wikipedia.org/wiki/Cardinal_(Catholic_Church)"
     },
     {
       "m": 3,
@@ -29833,6 +29849,14 @@
     {
       "m": 3,
       "d": 15,
+      "year": 2025,
+      "title": "The 2025 Belgrade stampede begins amidst the student-led anti-corruption protests.",
+      "description": "",
+      "sourceUrl": "https://en.wikipedia.org/wiki/2025_Belgrade_stampede"
+    },
+    {
+      "m": 3,
+      "d": 15,
       "year": 2022,
       "title": "The 2022 Sri Lankan protests begins amidst Sri Lanka's economic collapse.",
       "description": "",
@@ -30042,7 +30066,7 @@
       "m": 3,
       "d": 15,
       "year": 1892,
-      "title": "The Lobau bombing is one of the first attacks of the Ère des attentats (1892-1894).",
+      "title": "The Lobau bombing is one of the first attacks of the Ère des attentats (1892–1894).",
       "description": "",
       "sourceUrl": "https://en.wikipedia.org/wiki/Lobau_bombing"
     },
@@ -43082,7 +43106,7 @@
       "m": 4,
       "d": 15,
       "year": 1912,
-      "title": "The British passenger liner RMS Titanic sinks in the North Atlantic at 2:20 a.m., two hours and forty minutes after hitting an iceberg. Only 712 of 2,207 passengers and crew on board survive.",
+      "title": "The British passenger liner RMS Titanic sinks in the North Atlantic at 2:20 a.m., two hours and forty minutes after hitting an iceberg. Only 712 of 2,208 passengers and crew on board survive.",
       "description": "",
       "sourceUrl": "https://en.wikipedia.org/wiki/Titanic"
     },
@@ -44450,9 +44474,9 @@
       "m": 4,
       "d": 19,
       "year": 2005,
-      "title": "Cardinal Joseph Ratzinger is elected to the papacy and becomes Pope Benedict XVI.",
+      "title": "Cardinal Joseph Ratzinger is elected Pope and takes the name Benedict XVI.",
       "description": "",
-      "sourceUrl": "https://en.wikipedia.org/wiki/2005_conclave"
+      "sourceUrl": "https://en.wikipedia.org/wiki/Cardinal_(Catholic_Church)"
     },
     {
       "m": 4,
@@ -51978,9 +52002,9 @@
       "m": 5,
       "d": 8,
       "year": 2025,
-      "title": "The 2025 papal conclave elects Cardinal Robert Francis Prevost, taking the name Leo XIV as the 267th Pope of the Catholic Church.",
+      "title": "Cardinal Robert Francis Prevost is elected Pope and takes the name Leo XIV.",
       "description": "",
-      "sourceUrl": "https://en.wikipedia.org/wiki/2025_conclave"
+      "sourceUrl": "https://en.wikipedia.org/wiki/Cardinal_(Catholic_Church)"
     },
     {
       "m": 5,
@@ -52801,6 +52825,14 @@
     {
       "m": 5,
       "d": 10,
+      "year": 2018,
+      "title": "Operation House of Cards: Israel launches airstrikes on Iranian military bases in Syria, destroying numerous Syrian air defense batteries.",
+      "description": "",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Operation_House_of_Cards"
+    },
+    {
+      "m": 5,
+      "d": 10,
       "year": 2017,
       "title": "Syrian civil war: The Syrian Democratic Forces (SDF) capture the last footholds of the Islamic State of Iraq and the Levant (ISIL) in Al-Tabqah, bringing the Battle of Tabqa to an end.",
       "description": "",
@@ -52869,6 +52901,14 @@
       "title": "In Thailand, a fire at the Kader Toy Factory kills over 200 workers.",
       "description": "",
       "sourceUrl": "https://en.wikipedia.org/wiki/Thailand"
+    },
+    {
+      "m": 5,
+      "d": 10,
+      "year": 1990,
+      "title": "Aviacsa Flight 100 crashes on approach to Tuxtla Gutiérrez International Airport, killing 24 people.",
+      "description": "",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Aviacsa_Flight_100"
     },
     {
       "m": 5,
@@ -56556,7 +56596,7 @@
       "year": 1848,
       "title": "Opening of the first German National Assembly (Nationalversammlung) in Frankfurt, Germany.",
       "description": "",
-      "sourceUrl": "https://en.wikipedia.org/wiki/National_Assembly"
+      "sourceUrl": "https://en.wikipedia.org/wiki/National_assembly"
     },
     {
       "m": 5,
@@ -61314,7 +61354,7 @@
       "m": 5,
       "d": 28,
       "year": 2010,
-      "title": "In West Bengal, India, the Jnaneswari Express train derailment and subsequent collision kills 148 passengers.[citation needed]",
+      "title": "In West Bengal, India, the Jnaneswari Express train derailment and subsequent collision kills 148 passengers.[citation needed ]",
       "description": "",
       "sourceUrl": "https://en.wikipedia.org/wiki/West_Bengal"
     },
@@ -61442,7 +61482,7 @@
       "m": 5,
       "d": 28,
       "year": 1961,
-      "title": "Peter Benenson's article The Forgotten Prisoners is published in several internationally read newspapers. This will later be thought of as the founding of the human rights organization Amnesty International.[citation needed]",
+      "title": "Peter Benenson's article The Forgotten Prisoners is published in several internationally read newspapers. This will later be thought of as the founding of the human rights organization Amnesty International.[citation needed ]",
       "description": "",
       "sourceUrl": "https://en.wikipedia.org/wiki/Peter_Benenson"
     },
@@ -61482,7 +61522,7 @@
       "m": 5,
       "d": 28,
       "year": 1936,
-      "title": "Alan Turing submits On Computable Numbers for publication.[citation needed]",
+      "title": "Alan Turing submits On Computable Numbers for publication.[citation needed ]",
       "description": "",
       "sourceUrl": "https://en.wikipedia.org/wiki/Alan_Turing"
     },
@@ -61490,7 +61530,7 @@
       "m": 5,
       "d": 28,
       "year": 1934,
-      "title": "Near Callander, Ontario, Canada, the Dionne quintuplets are born to Oliva and Elzire Dionne; they will be the first quintuplets to survive infancy.[citation needed]",
+      "title": "Near Callander, Ontario, Canada, the Dionne quintuplets are born to Oliva and Elzire Dionne; they will be the first quintuplets to survive infancy.[citation needed ]",
       "description": "",
       "sourceUrl": "https://en.wikipedia.org/wiki/Callander%2C_Ontario"
     },
@@ -61498,7 +61538,7 @@
       "m": 5,
       "d": 28,
       "year": 1932,
-      "title": "In the Netherlands, construction of the Afsluitdijk is completed and the Zuiderzee bay is converted to the freshwater IJsselmeer.[citation needed]",
+      "title": "In the Netherlands, construction of the Afsluitdijk is completed and the Zuiderzee bay is converted to the freshwater IJsselmeer.[citation needed ]",
       "description": "",
       "sourceUrl": "https://en.wikipedia.org/wiki/Afsluitdijk"
     },
@@ -61522,7 +61562,7 @@
       "m": 5,
       "d": 28,
       "year": 1907,
-      "title": "The first Isle of Man TT race is held.[citation needed]",
+      "title": "The first Isle of Man TT race is held.[citation needed ]",
       "description": "",
       "sourceUrl": "https://en.wikipedia.org/wiki/Isle_of_Man_TT"
     },
@@ -64402,7 +64442,7 @@
       "m": 6,
       "d": 3,
       "year": 1326,
-      "title": "The Treaty of Novgorod delineates borders between Russia and Norway in Finnmark.",
+      "title": "The Treaty of Novgorod delineates borders between Novgorod Republic and Norway in Finnmark.",
       "description": "",
       "sourceUrl": "https://en.wikipedia.org/wiki/Treaty_of_Novgorod_(1326)"
     },
@@ -65298,7 +65338,7 @@
       "m": 6,
       "d": 5,
       "year": 1883,
-      "title": "The first regularly scheduled Orient Express departs Paris.[citation needed]",
+      "title": "The first regularly scheduled Orient Express departs Paris.[citation needed ]",
       "description": "",
       "sourceUrl": "https://en.wikipedia.org/wiki/Orient_Express"
     },
@@ -70026,9 +70066,9 @@
       "m": 6,
       "d": 16,
       "year": 1846,
-      "title": "The Papal conclave of 1846 elects Pope Pius IX, beginning the longest reign in the history of the papacy.",
+      "title": "Cardinal Giovanni Mastai-Ferretti is elected Pope and takes the name Pius IX, beginning the longest reign in the history of the papacy.",
       "description": "",
-      "sourceUrl": "https://en.wikipedia.org/wiki/1846_conclave"
+      "sourceUrl": "https://en.wikipedia.org/wiki/Cardinal_(Catholic_Church)"
     },
     {
       "m": 6,
@@ -70610,7 +70650,7 @@
       "m": 6,
       "d": 17,
       "year": 1128,
-      "title": "Former Empress Matilda, daughter and designated heiress of king Henry I of England, marries Geoffrey Plantagenet, Count of Anjou.",
+      "title": "Former Empress Matilda, daughter and designated heiress of king Henry I of England, marries Geoffrey V of Anjou.",
       "description": "",
       "sourceUrl": "https://en.wikipedia.org/wiki/Empress_Matilda"
     },
@@ -70794,7 +70834,7 @@
       "m": 6,
       "d": 18,
       "year": 1948,
-      "title": "Britain, France and the United States announce that on June 21, the Deutsche Mark will be introduced in western Germany and West Berlin. Over the next six days, Communists increasingly restrict access to Berlin.[citation needed]",
+      "title": "Britain, France and the United States announce that on June 21, the Deutsche Mark will be introduced in western Germany and West Berlin. Over the next six days, Communists increasingly restrict access to Berlin.[citation needed ]",
       "description": "",
       "sourceUrl": "https://en.wikipedia.org/wiki/Deutsche_Mark"
     },
@@ -72074,9 +72114,9 @@
       "m": 6,
       "d": 21,
       "year": 1963,
-      "title": "Cardinal Giovanni Battista Montini is elected as Pope Paul VI.",
+      "title": "Cardinal Giovanni Battista Montini is elected Pope and takes the name Paul VI.",
       "description": "",
-      "sourceUrl": "https://en.wikipedia.org/wiki/1963_conclave"
+      "sourceUrl": "https://en.wikipedia.org/wiki/Cardinal_(Catholic_Church)"
     },
     {
       "m": 6,
@@ -92545,6 +92585,14 @@
     {
       "m": 8,
       "d": 4,
+      "year": 1903,
+      "title": "Cardinal Giuseppe Sarto is elected Pope and takes the name Pius X.",
+      "description": "",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Cardinal_(Catholic_Church)"
+    },
+    {
+      "m": 8,
+      "d": 4,
       "year": 1892,
       "title": "The father and stepmother of Lizzie Borden are found murdered in their Fall River, Massachusetts home. She will be tried and acquitted for the crimes a year later.",
       "description": "",
@@ -94010,7 +94058,7 @@
       "m": 8,
       "d": 7,
       "year": 1890,
-      "title": "Anna Månsdotter, found guilty of the 1889 Yngsjö murder, becomes the last woman to be executed in Sweden.[better source needed]",
+      "title": "Anna Månsdotter, found guilty of the 1889 Yngsjö murder, becomes the last woman to be executed in Sweden.[better source needed ]",
       "description": "",
       "sourceUrl": "https://en.wikipedia.org/wiki/Yngsj%C3%B6_murder"
     },
@@ -94786,7 +94834,7 @@
       "m": 8,
       "d": 9,
       "year": 1965,
-      "title": "The State of Singapore separates from the Malaysian federation due to a heated ideological conflict between their ruling parties.[citation needed][needs copy edit]",
+      "title": "The State of Singapore separates from the Malaysian federation due to a heated ideological conflict between their ruling parties.[citation needed ][needs copy edit]",
       "description": "",
       "sourceUrl": "https://en.wikipedia.org/wiki/State_of_Singapore_(Malaysia)"
     },
@@ -103306,9 +103354,9 @@
       "m": 8,
       "d": 26,
       "year": 1978,
-      "title": "Papal conclave: Albino Luciani is elected as Pope John Paul I.",
+      "title": "Cardinal Albino Luciani is elected Pope and takes the name John Paul I.",
       "description": "",
-      "sourceUrl": "https://en.wikipedia.org/wiki/August_1978_conclave"
+      "sourceUrl": "https://en.wikipedia.org/wiki/Cardinal_(Catholic_Church)"
     },
     {
       "m": 8,
@@ -110596,7 +110644,7 @@
       "year": 2001,
       "title": "During his appearance on the British TV game show Who Wants to be a Millionaire?, contestant Charles Ingram reaches the £1 million top prize, but it was later revealed that he had cheated to the top prize by listening to coughs from his wif",
       "description": "",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Charles_Ingram"
+      "sourceUrl": "https://en.wikipedia.org/wiki/Who_Wants_to_Be_a_Millionaire%3F_(British_game_show)"
     },
     {
       "m": 9,
@@ -111828,7 +111876,7 @@
       "year": 1977,
       "title": "South African anti-apartheid activist Steve Biko dies in police custody.",
       "description": "",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Internal_resistance_to_apartheid"
+      "sourceUrl": "https://en.wikipedia.org/wiki/Internal_resistance_to_apartheid_in_South_Africa"
     },
     {
       "m": 9,
@@ -115820,7 +115868,7 @@
       "year": 1965,
       "title": "Following the Battle of Burki, the Indian Army captures Dograi in during the Indo-Pakistani War of 1965.",
       "description": "",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Battle_of_Burki"
+      "sourceUrl": "https://en.wikipedia.org/wiki/Battle_of_Barki"
     },
     {
       "m": 9,
@@ -120025,18 +120073,18 @@
     {
       "m": 9,
       "d": 30,
-      "year": 1895,
-      "title": "Friedrich Nietzsche finished writing The Antichrist, with the 7 propositions Law Against Christianity, marked by him as a Day of Salvation, Day and Year 1 of a new calendar.",
+      "year": 1888,
+      "title": "Jack the Ripper kills his third and fourth victims, Elizabeth Stride and Catherine Eddowes.",
       "description": "",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Friedrich_Nietzsche"
+      "sourceUrl": "https://en.wikipedia.org/wiki/Jack_the_Ripper"
     },
     {
       "m": 9,
       "d": 30,
       "year": 1888,
-      "title": "Jack the Ripper kills his third and fourth victims, Elizabeth Stride and Catherine Eddowes.",
+      "title": "Friedrich Nietzsche finished writing The Antichrist, with the 7 propositions Law Against Christianity, marked by him as a Day of Salvation, Day and Year 1 of a new calendar.",
       "description": "",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Jack_the_Ripper"
+      "sourceUrl": "https://en.wikipedia.org/wiki/Friedrich_Nietzsche"
     },
     {
       "m": 9,
@@ -122106,7 +122154,7 @@
       "m": 10,
       "d": 5,
       "year": 1970,
-      "title": "The Public Broadcasting Service (PBS) is founded in the United States.[citation needed]",
+      "title": "The Public Broadcasting Service (PBS) is founded in the United States.[citation needed ]",
       "description": "",
       "sourceUrl": "https://en.wikipedia.org/wiki/PBS"
     },
@@ -126666,9 +126714,9 @@
       "m": 10,
       "d": 16,
       "year": 1978,
-      "title": "Cardinal Karol Wojtyła is elected to the papacy as Pope John Paul II, he becomes the first non-Italian pontiff since 1523.",
+      "title": "Cardinal Karol Wojtyła is elected Pope and takes the name John Paul II, he becomes the first non-Italian pontiff since 1523.",
       "description": "",
-      "sourceUrl": "https://en.wikipedia.org/wiki/October_1978_conclave"
+      "sourceUrl": "https://en.wikipedia.org/wiki/Cardinal_(Catholic_Church)"
     },
     {
       "m": 10,
@@ -128490,7 +128538,7 @@
       "m": 10,
       "d": 19,
       "year": -202,
-      "title": "Second Punic War: At the Battle of Zama, Roman legions under Scipio Africanus defeat Hannibal Barca, leader of the army defending Carthage.[citation needed]",
+      "title": "Second Punic War: At the Battle of Zama, Roman legions under Scipio Africanus defeat Hannibal Barca, leader of the army defending Carthage.[citation needed ]",
       "description": "",
       "sourceUrl": "https://en.wikipedia.org/wiki/Second_Punic_War"
     },
@@ -132066,9 +132114,9 @@
       "m": 10,
       "d": 28,
       "year": 1958,
-      "title": "John XXIII is elected Pope.",
+      "title": "Cardinal Angelo Roncalli is elected Pope and takes the name John XXIII.",
       "description": "",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Pope_John_XXIII"
+      "sourceUrl": "https://en.wikipedia.org/wiki/Cardinal_(Catholic_Church)"
     },
     {
       "m": 10,
@@ -134989,6 +135037,14 @@
       "title": "World War II: The Koli Point action begins during the Guadalcanal campaign and ends on November 12.",
       "description": "",
       "sourceUrl": "https://en.wikipedia.org/wiki/World_War_II"
+    },
+    {
+      "m": 11,
+      "d": 3,
+      "year": 1940,
+      "title": "British merchant cruiser HMS Laurentic, while responding to a distress call, is torpedoed multiple times and sunk by German submarine U-99 with the loss of 49 men out of 416 complement.",
+      "description": "",
+      "sourceUrl": "https://en.wikipedia.org/wiki/SS_Laurentic_(1927)"
     },
     {
       "m": 11,
@@ -142257,14 +142313,6 @@
     {
       "m": 11,
       "d": 19,
-      "year": 2026,
-      "title": "Rockstar Games releases Grand Theft Auto VI for PlayStation 5 and Xbox Series X/S, considered the most anticipated video game in history.",
-      "description": "",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Rockstar_Games"
-    },
-    {
-      "m": 11,
-      "d": 19,
       "year": 2023,
       "title": "The 2023 Cricket World Cup final takes place at the Narendra Modi Stadium in Ahmedabad, India, played between host nation India and Australia.",
       "description": "",
@@ -144705,6 +144753,14 @@
     {
       "m": 11,
       "d": 24,
+      "year": 1879,
+      "title": "William Ewart Gladstone begins his landmark Midlothian campaign, in which he sharply attacks the policies of his Conservative opponent, Prime Minister Benjamin Disraeli.",
+      "description": "",
+      "sourceUrl": "https://en.wikipedia.org/wiki/William_Ewart_Gladstone"
+    },
+    {
+      "m": 11,
+      "d": 24,
       "year": 1877,
       "title": "Anna Sewell's animal welfare novel Black Beauty is published.",
       "description": "",
@@ -144865,6 +144921,22 @@
     {
       "m": 11,
       "d": 25,
+      "year": 2023,
+      "title": "Three Palestinian students are injured in a shooting in Burlington, Vermont.",
+      "description": "",
+      "sourceUrl": "https://en.wikipedia.org/wiki/2023_Vermont_shooting_of_Palestinian_students"
+    },
+    {
+      "m": 11,
+      "d": 25,
+      "year": 2021,
+      "title": "A fire at a coal mine in Kemerovo Oblast kills 51 people.",
+      "description": "",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Listvyazhnaya_mine_disaster"
+    },
+    {
+      "m": 11,
+      "d": 25,
       "year": 2009,
       "title": "Jeddah floods: Freak rains swamp the city of Jeddah, Saudi Arabia, during an ongoing Hajj pilgrimage. Three thousand cars are swept away and 122 people perish in the torrents, with 350 others missing.",
       "description": "",
@@ -144882,7 +144954,7 @@
       "m": 11,
       "d": 25,
       "year": 2000,
-      "title": "The 2000 Baku earthquake, with a Richter magnitude of 7.0 kills 26 people dead in Baku, Azerbaijan, being the strongest earthquake in the region in 158 years.",
+      "title": "The 2000 Baku earthquake, with a Richter magnitude of 7.0 kills 26 people in Baku, Azerbaijan.",
       "description": "",
       "sourceUrl": "https://en.wikipedia.org/wiki/2000_Baku_earthquake"
     },
@@ -145365,6 +145437,14 @@
       "title": "Servius Tullius, king of Rome, celebrates the first of his three triumphs for his victory over the Etruscans.",
       "description": "",
       "sourceUrl": "https://en.wikipedia.org/wiki/Servius_Tullius"
+    },
+    {
+      "m": 11,
+      "d": 26,
+      "year": 2026,
+      "title": "A fuel tanker crash in Giza, Egypt causes an explosion and fire. 32 are killed and 25 are injured, making it the deadliest fuel tanker explosion in Egyptian history.",
+      "description": "",
+      "sourceUrl": "https://en.wikipedia.org/wiki/2026_Giza_fuel_tanker_explosion"
     },
     {
       "m": 11,
@@ -146226,7 +146306,7 @@
       "m": 11,
       "d": 27,
       "year": 602,
-      "title": "Byzantine Emperor Maurice and his sons are beheaded by officers of the usurper Phocas and subsequently burried at the monastery of St. Mamas.",
+      "title": "Byzantine Emperor Maurice and his sons are beheaded by officers of the usurper Phocas and subsequently buried at the monastery of Saint Mamas.",
       "description": "",
       "sourceUrl": "https://en.wikipedia.org/wiki/Byzantine_Empire"
     },
@@ -146234,7 +146314,7 @@
       "m": 11,
       "d": 27,
       "year": 511,
-      "title": "King Clovis I dies at Lutetia and is buried in the Abbey of St Genevieve.",
+      "title": "King Clovis I dies at Lutetia and is buried in the Abbey of Saint Genevieve.",
       "description": "",
       "sourceUrl": "https://en.wikipedia.org/wiki/Clovis_I"
     },
@@ -146685,6 +146765,14 @@
       "title": "The Polish–Lithuanian Commonwealth Navy has its greatest and last naval victory in the Battle of Oliwa.",
       "description": "",
       "sourceUrl": "https://en.wikipedia.org/wiki/Polish%E2%80%93Lithuanian_Commonwealth_Navy"
+    },
+    {
+      "m": 11,
+      "d": 28,
+      "year": 1596,
+      "title": "The baptism of Princess Elizabeth, daughter of James VI and I and Anne of Denmark, is celebrated at Holyrood Palace in Edinburgh.",
+      "description": "",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Elizabeth_Stuart%2C_Queen_of_Bohemia"
     },
     {
       "m": 11,
@@ -147690,7 +147778,7 @@
       "m": 12,
       "d": 1,
       "year": 1963,
-      "title": "Nagaland, became the 16th state of India.",
+      "title": "Nagaland became the 16th state of India.",
       "description": "",
       "sourceUrl": "https://en.wikipedia.org/wiki/Nagaland"
     },
@@ -147781,6 +147869,14 @@
       "title": "Sergei Kirov is assassinated, paving way for the repressive Great Purge, and Vinnytsia massacre by General Secretary of the Communist Party of the Soviet Union, Joseph Stalin.",
       "description": "",
       "sourceUrl": "https://en.wikipedia.org/wiki/Sergei_Kirov"
+    },
+    {
+      "m": 12,
+      "d": 1,
+      "year": 1925,
+      "title": "Signing of the treaties of Locarno, which confirm the inviolability of the borders between Belgium, France and Germany.",
+      "description": "",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Locarno_Treaties"
     },
     {
       "m": 12,
@@ -147946,9 +148042,17 @@
       "m": 12,
       "d": 1,
       "year": 1577,
-      "title": "English Courtiers Christopher Hatton and Thomas Heneage are knighted by Queen Elizabeth I.",
+      "title": "English courtiers Christopher Hatton and Thomas Heneage are knighted by Queen Elizabeth I.",
       "description": "",
       "sourceUrl": "https://en.wikipedia.org/wiki/Christopher_Hatton"
+    },
+    {
+      "m": 12,
+      "d": 1,
+      "year": 1501,
+      "title": "The death of George, Duke of Bavaria, without male heirs triggers the War of the Succession of Landshut as George defied the succession agreement he made with his cousins as well as imperial rights by naming his daughter Elizabeth as his he",
+      "description": "",
+      "sourceUrl": "https://en.wikipedia.org/wiki/George%2C_Duke_of_Bavaria"
     },
     {
       "m": 12,
@@ -148257,6 +148361,14 @@
     {
       "m": 12,
       "d": 2,
+      "year": 1922,
+      "title": "The Uqair Protocol of 1922, brought by British intervention, ends an ongoing border conflict between Kuwait and Saudi Arabia by demarcating their borders and creating a neutral zone.",
+      "description": "",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Uqair_Protocol_of_1922"
+    },
+    {
+      "m": 12,
+      "d": 2,
       "year": 1919,
       "title": "Ukrainian War of Independence: Ukrainian Bolsheviks attempt to assassinate Nestor Makhno as part of the Polonsky conspiracy.",
       "description": "",
@@ -148285,6 +148397,14 @@
       "title": "Philippine–American War: The Battle of Tirad Pass, known as the \"Filipino Thermopylae\", is fought.",
       "description": "",
       "sourceUrl": "https://en.wikipedia.org/wiki/Philippine%E2%80%93American_War"
+    },
+    {
+      "m": 12,
+      "d": 2,
+      "year": 1878,
+      "title": "British forces under Frederick Roberts, 1st Earl Roberts, defeats an Afghan army under Sher Ali Khan in the battle of Peiwar Kotal during the Second Anglo-Afghan War.",
+      "description": "",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Frederick_Roberts%2C_1st_Earl_Roberts"
     },
     {
       "m": 12,
@@ -148393,6 +148513,14 @@
     {
       "m": 12,
       "d": 2,
+      "year": 1428,
+      "title": "The defeat of Appenzell in a battle near Herisau by Frederick VII of Toggenburg leads to the end of the Appenzell Wars.",
+      "description": "",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Appenzell"
+    },
+    {
+      "m": 12,
+      "d": 2,
       "year": 1409,
       "title": "The University of Leipzig opens.",
       "description": "",
@@ -148428,7 +148556,7 @@
       "year": 2022,
       "title": "Massive power outage after Moore County substation attack that leaves 45,000 people without power for five days, leading to an FBI probe.",
       "description": "",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Moore_County_substation_attack"
+      "sourceUrl": "https://en.wikipedia.org/wiki/2022_Moore_County_substation_attack"
     },
     {
       "m": 12,
@@ -149345,6 +149473,14 @@
     {
       "m": 12,
       "d": 4,
+      "year": 1154,
+      "title": "Election of pope Adrian IV following the death of pope Anastasius IV the day prior. Adrian IV is the only English pope.",
+      "description": "",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Pope_Adrian_IV"
+    },
+    {
+      "m": 12,
+      "d": 4,
       "year": 1110,
       "title": "An army led by Baldwin I of Jerusalem and Sigurd the Crusader of Norway captures Sidon at the end of the First Crusade.",
       "description": "",
@@ -149429,6 +149565,14 @@
       "title": "Space Shuttle Endeavour launches on STS-108, carrying the Expedition 4 crew to the International Space Station.",
       "description": "",
       "sourceUrl": "https://en.wikipedia.org/wiki/Space_Shuttle_Endeavour"
+    },
+    {
+      "m": 12,
+      "d": 5,
+      "year": 2001,
+      "title": "Afghan leaders in Bonn come to an agreement on creating a governing authority in the aftermath of the overthrow of the Taliban regime a couple of weeks earlier during the US invasion of Afghanistan.",
+      "description": "",
+      "sourceUrl": "https://en.wikipedia.org/wiki/International_Conference_on_Afghanistan%2C_Bonn_(2001)"
     },
     {
       "m": 12,
@@ -149709,6 +149853,14 @@
       "title": "Seven Years' War: Battle of Leuthen: Frederick II of Prussia leads Prussian forces to a decisive victory over Austrian forces under Prince Charles Alexander of Lorraine.",
       "description": "",
       "sourceUrl": "https://en.wikipedia.org/wiki/Seven_Years'_War"
+    },
+    {
+      "m": 12,
+      "d": 5,
+      "year": 1726,
+      "title": "First edition of the English newspaper The Craftsman, which leads the opposition to Robert Walpole.",
+      "description": "",
+      "sourceUrl": "https://en.wikipedia.org/wiki/The_Craftsman_(newspaper)"
     },
     {
       "m": 12,
@@ -150157,6 +150309,14 @@
       "title": "Mongol invasion of Rus': Kyiv, defended by Voivode Dmytro, falls to the Mongols under Batu Khan.",
       "description": "",
       "sourceUrl": "https://en.wikipedia.org/wiki/Mongol_invasion_of_Kievan_Rus'"
+    },
+    {
+      "m": 12,
+      "d": 6,
+      "year": 1060,
+      "title": "Election of pope Nicholas II in opposition to antipope Benedict X who is generally not recognised due to issues with his election.",
+      "description": "",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Pope_Nicholas_II"
     },
     {
       "m": 12,
@@ -151746,7 +151906,7 @@
       "m": 12,
       "d": 11,
       "year": 2020,
-      "title": "The Food and Drug Administration issues an Emergency Use Authorization on the Pfizer–BioNTech COVID-19 vaccine, the first COVID-19 vaccine to be approved by the agency.",
+      "title": "The Food and Drug Administration issues an emergency use authorization on the Pfizer–BioNTech COVID-19 vaccine, the first COVID-19 vaccine to be approved by the agency.",
       "description": "",
       "sourceUrl": "https://en.wikipedia.org/wiki/Food_and_Drug_Administration"
     },
@@ -155130,9 +155290,9 @@
       "m": 12,
       "d": 19,
       "year": 1912,
-      "title": "William Van Schaick, captain of the steamship General Slocum which caught fire and killed over one thousand people, is pardoned by U.S. President William Howard Taft after 3+1⁄2 years in Sing Sing prison.",
+      "title": "William Van Schaick, captain of the paddle steamer General Slocum which caught fire and killed over one thousand people, is pardoned by U.S. President William Howard Taft after 3+1⁄2 years in Sing Sing prison.",
       "description": "",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Steamboat"
+      "sourceUrl": "https://en.wikipedia.org/wiki/William_Van_Schaick"
     },
     {
       "m": 12,
@@ -159978,7 +160138,7 @@
       "m": 12,
       "d": 31,
       "year": 1501,
-      "title": "The First Battle of Cannanore commences, seeing the first use of the naval line of battle.[citation needed]",
+      "title": "The First Battle of Cannanore commences, seeing the first use of the naval line of battle.[citation needed ]",
       "description": "",
       "sourceUrl": "https://en.wikipedia.org/wiki/First_Battle_of_Cannanore"
     },
@@ -159994,7 +160154,7 @@
       "m": 12,
       "d": 31,
       "year": 1225,
-      "title": "The Lý dynasty of Vietnam ends after 216 years by the enthronement of the boy emperor Trần Thái Tông, husband of the last Lý monarch, Lý Chiêu Hoàng, starting the Trần dynasty.[citation needed]",
+      "title": "The Lý dynasty of Vietnam ends after 216 years by the enthronement of the boy emperor Trần Thái Tông, husband of the last Lý monarch, Lý Chiêu Hoàng, starting the Trần dynasty.[citation needed ]",
       "description": "",
       "sourceUrl": "https://en.wikipedia.org/wiki/L%C3%BD_dynasty"
     },
