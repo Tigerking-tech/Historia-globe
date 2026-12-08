@@ -3,7 +3,7 @@
   "source": "https://api.wikimedia.org/feed/v1/wikipedia/en/onthisday/all",
   "status": "ok",
   "caveat": "本数据集只用于静态日期页的文本补充：条目没有经纬度，不生成事件页/地点页，也不进入地球点位层。",
-  "eventCount": 20023,
+  "eventCount": 20044,
   "daysWithEvents": 366,
   "events": [
     {
@@ -1652,7 +1652,7 @@
       "year": 1833,
       "title": "Captain James Onslow, in the Clio, reasserts British sovereignty over the Falkland Islands.",
       "description": "",
-      "sourceUrl": "https://en.wikipedia.org/wiki/British_Re-occupation_of_the_Falkland_Islands_(1833)"
+      "sourceUrl": "https://en.wikipedia.org/wiki/Reassertion_of_British_sovereignty_over_the_Falkland_Islands_(1833)"
     },
     {
       "m": 1,
@@ -9058,7 +9058,7 @@
       "m": 1,
       "d": 22,
       "year": 1919,
-      "title": "Act Zluky is signed, unifying the Ukrainian People's Republic and the West Ukrainian National Republic.",
+      "title": "Act Zluky is signed, unifying the Ukrainian People's Republic and the West Ukrainian People's Republic.",
       "description": "",
       "sourceUrl": "https://en.wikipedia.org/wiki/Unification_Act"
     },
@@ -12258,7 +12258,7 @@
       "m": 1,
       "d": 30,
       "year": 1945,
-      "title": "World War II: The Wilhelm Gustloff, overfilled with German refugees, sinks in the Baltic Sea after being torpedoed by a Soviet submarine, killing approximately 9,500 people.",
+      "title": "World War II: MV Wilhelm Gustloff, overfilled with German refugees, sinks in the Baltic Sea after being torpedoed by a Soviet submarine, killing approximately 9,500 people. It is the deadliest maritime disaster in modern history.",
       "description": "",
       "sourceUrl": "https://en.wikipedia.org/wiki/MV_Wilhelm_Gustloff"
     },
@@ -12268,7 +12268,7 @@
       "year": 1945,
       "title": "World War II: Raid at Cabanatuan: One hundred and twenty-six American Rangers and Filipino resistance fighters liberate over 500 Allied prisoners from the Japanese-controlled Cabanatuan POW camp.",
       "description": "",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Raid_at_Cabanatuan"
+      "sourceUrl": "https://en.wikipedia.org/wiki/World_War_II"
     },
     {
       "m": 1,
@@ -13653,6 +13653,14 @@
       "title": "Mexican–American War: The Treaty of Guadalupe Hidalgo is signed.",
       "description": "",
       "sourceUrl": "https://en.wikipedia.org/wiki/Mexican%E2%80%93American_War"
+    },
+    {
+      "m": 2,
+      "d": 2,
+      "year": 1831,
+      "title": "Cardinal Bartolomeo Cappellari is elected Pope and takes the name Gregory XVI.",
+      "description": "",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Cardinal_(Catholic_Church)"
     },
     {
       "m": 2,
@@ -15738,7 +15746,7 @@
       "m": 2,
       "d": 8,
       "year": 2020,
-      "title": "A soldier opens fire in a military camp and a shopping center in Nakhon Ratchasima, Thailand, killing 29 people and injuring 58 others before being shot dead by police the next day. It is considered the deadliest mass shooting in the countr",
+      "title": "A soldier opens fire in a military camp and a shopping center in Nakhon Ratchasima, Thailand, killing 30 people and injuring at least 57 others before being shot dead by police the next day. It is considered the deadliest mass shooting in t",
       "description": "",
       "sourceUrl": "https://en.wikipedia.org/wiki/Nakhon_Ratchasima_shootings"
     },
@@ -18965,6 +18973,14 @@
       "title": "The Roman Republic is proclaimed after Louis-Alexandre Berthier, a general of Napoleon, had invaded the city of Rome five days earlier.",
       "description": "",
       "sourceUrl": "https://en.wikipedia.org/wiki/Roman_Republic_(1798%E2%80%931799)"
+    },
+    {
+      "m": 2,
+      "d": 15,
+      "year": 1775,
+      "title": "Cardinal Giovanni Braschi is elected Pope and takes the name Pius VI.",
+      "description": "",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Cardinal_(Catholic_Church)"
     },
     {
       "m": 2,
@@ -29777,6 +29793,14 @@
     {
       "m": 3,
       "d": 14,
+      "year": 1800,
+      "title": "Cardinal Barnaba Chiaramonti is elected Pope and takes the name Pius VII.",
+      "description": "",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Cardinal_(Catholic_Church)"
+    },
+    {
+      "m": 3,
+      "d": 14,
       "year": 1794,
       "title": "Eli Whitney is granted a patent for the cotton gin.",
       "description": "",
@@ -35481,6 +35505,14 @@
     {
       "m": 3,
       "d": 28,
+      "year": 1915,
+      "title": "World War I: Passenger liner SS Falaba is torpedoed and sunk by U-28, with 104 killed out 242 passengers and crew aboard. The sinking causes diplomatic tensions between the United States and Germany due to killing of a U.S. citizen, known t",
+      "description": "",
+      "sourceUrl": "https://en.wikipedia.org/wiki/World_War_I"
+    },
+    {
+      "m": 3,
+      "d": 28,
       "year": 1910,
       "title": "Henri Fabre becomes the first person to fly a seaplane, the Fabre Hydravion, after taking off from water runway Étang le Barre, near Marseille.",
       "description": "",
@@ -36733,6 +36765,14 @@
       "title": "Commodore Matthew Perry signs the Convention of Kanagawa with the Tokugawa Shogunate, opening the ports of Shimoda and Hakodate to American trade.",
       "description": "",
       "sourceUrl": "https://en.wikipedia.org/wiki/Commodore_(United_States)"
+    },
+    {
+      "m": 3,
+      "d": 31,
+      "year": 1829,
+      "title": "Cardinal Francesco Castiglioni is elected Pope and takes the name Pius VIII.",
+      "description": "",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Cardinal_(Catholic_Church)"
     },
     {
       "m": 3,
@@ -39226,7 +39266,7 @@
       "m": 4,
       "d": 6,
       "year": 1929,
-      "title": "Huey P. Long, Governor of Louisiana, is impeached by the Louisiana House of Representatives.",
+      "title": "Huey Long, Governor of Louisiana, is impeached by the Louisiana House of Representatives.",
       "description": "",
       "sourceUrl": "https://en.wikipedia.org/wiki/Huey_Long"
     },
@@ -39237,6 +39277,14 @@
       "title": "Varney Airlines makes its first commercial flight (Varney is the root company of United Airlines).",
       "description": "",
       "sourceUrl": "https://en.wikipedia.org/wiki/Varney_Air_Lines"
+    },
+    {
+      "m": 4,
+      "d": 6,
+      "year": 1919,
+      "title": "Suchon-ri massacre: The Imperial Japanese Army murdered one resident and burnt down 34 houses in Suchon-ri as retaliation of the March First Movement protests in the region.",
+      "description": "",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Suchon-ri_massacre"
     },
     {
       "m": 4,
@@ -43106,7 +43154,7 @@
       "m": 4,
       "d": 15,
       "year": 1912,
-      "title": "The British passenger liner RMS Titanic sinks in the North Atlantic at 2:20 a.m., two hours and forty minutes after hitting an iceberg. Only 712 of 2,208 passengers and crew on board survive.",
+      "title": "The British passenger liner RMS Titanic sinks in the North Atlantic at 2:20 a.m., two hours and forty minutes after hitting an iceberg. Only 712 of 2,207 passengers and crew on board survive.",
       "description": "",
       "sourceUrl": "https://en.wikipedia.org/wiki/Titanic"
     },
@@ -43165,14 +43213,6 @@
       "title": "Samuel Johnson's A Dictionary of the English Language is published in London.",
       "description": "",
       "sourceUrl": "https://en.wikipedia.org/wiki/Samuel_Johnson"
-    },
-    {
-      "m": 4,
-      "d": 15,
-      "year": 1738,
-      "title": "Serse, an Italian opera by George Frideric Handel, receives its premiere performance in London, England.",
-      "description": "",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Serse"
     },
     {
       "m": 4,
@@ -46732,7 +46772,7 @@
       "year": 2005,
       "title": "A seven-car commuter train derails and crashes into an apartment building near Amagasaki Station in Japan, killing 107, including the driver.",
       "description": "",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Amagasaki_derailment"
+      "sourceUrl": "https://en.wikipedia.org/wiki/2005_Amagasaki_derailment"
     },
     {
       "m": 4,
@@ -57625,6 +57665,14 @@
     {
       "m": 5,
       "d": 20,
+      "year": 1624,
+      "title": "Dutch settlers disembark on what is now Governors Island in New York Harbor, which would become part of New Amsterdam, and claim legal possession of the territory of New Netherland.",
+      "description": "",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Governors_Island"
+    },
+    {
+      "m": 5,
+      "d": 20,
       "year": 1609,
       "title": "Shakespeare's sonnets are first published in London, perhaps illicitly, by the publisher Thomas Thorpe.",
       "description": "",
@@ -58372,7 +58420,7 @@
       "year": 2021,
       "title": "Hypothermia kills 21 runners in the 100 km (60-mile) Gansu ultramarathon disaster in China.",
       "description": "",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Gansu_ultramarathon_disaster"
+      "sourceUrl": "https://en.wikipedia.org/wiki/2021_Gansu_ultramarathon_disaster"
     },
     {
       "m": 5,
@@ -60949,6 +60997,14 @@
       "title": "First Chechen War: Russian president Boris Yeltsin meets with Chechen rebels for the first time and negotiates a cease-fire.",
       "description": "",
       "sourceUrl": "https://en.wikipedia.org/wiki/First_Chechen_War"
+    },
+    {
+      "m": 5,
+      "d": 27,
+      "year": 1989,
+      "title": "Concert for Democracy in China: A concert is held in Happy Valley Racecourse, Hong Kong, in support of the students in the 1989 Tiananmen Square Protests. It raised over HK$12,000,000 for the students.",
+      "description": "",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Concert_for_Democracy_in_China"
     },
     {
       "m": 5,
@@ -64098,17 +64154,9 @@
       "m": 6,
       "d": 3,
       "year": 2013,
-      "title": "The trial of United States Army private Chelsea Manning for leaking classified material to WikiLeaks begins in Fort Meade, Maryland.",
-      "description": "",
-      "sourceUrl": "https://en.wikipedia.org/wiki/United_States_v._Manning"
-    },
-    {
-      "m": 6,
-      "d": 3,
-      "year": 2013,
       "title": "At least 119 people are killed in a fire at a poultry farm in Jilin Province in northeastern China.",
       "description": "",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Jilin_Baoyuanfeng_poultry_plant_fire"
+      "sourceUrl": "https://en.wikipedia.org/wiki/2013_Jilin_factory_fire"
     },
     {
       "m": 6,
@@ -64117,14 +64165,6 @@
       "title": "A plane carrying 153 people crashes in a residential neighborhood in Lagos, Nigeria, killing everyone on board plus six people on the ground.",
       "description": "",
       "sourceUrl": "https://en.wikipedia.org/wiki/Dana_Air_Flight_0992"
-    },
-    {
-      "m": 6,
-      "d": 3,
-      "year": 2012,
-      "title": "The pageant for the Diamond Jubilee of Elizabeth II takes place on the River Thames.",
-      "description": "",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Thames_Diamond_Jubilee_Pageant"
     },
     {
       "m": 6,
@@ -78762,7 +78802,7 @@
       "m": 7,
       "d": 5,
       "year": 1997,
-      "title": "Sri Lankan Civil War: Sri Lankan Tamil MP A. Thangathurai is shot dead at Sri Shanmuga Hindu Ladies College in Trincomalee.",
+      "title": "Sri Lankan civil war: Sri Lankan Tamil MP A. Thangathurai is shot dead at Sri Shanmuga Hindu Ladies College in Trincomalee.",
       "description": "",
       "sourceUrl": "https://en.wikipedia.org/wiki/Sri_Lankan_civil_war"
     },
@@ -78802,7 +78842,7 @@
       "m": 7,
       "d": 5,
       "year": 1987,
-      "title": "Sri Lankan Civil War: The LTTE uses suicide attacks on the Sri Lankan Army for the first time. The Black Tigers are born and, in the following years, will continue to kill with the tactic.",
+      "title": "Sri Lankan civil war: The LTTE uses suicide attacks on the Sri Lankan Army for the first time. The Black Tigers are born and, in the following years, will continue to kill with the tactic.",
       "description": "",
       "sourceUrl": "https://en.wikipedia.org/wiki/Sri_Lankan_civil_war"
     },
@@ -78940,7 +78980,7 @@
       "year": 1945,
       "title": "The United Kingdom holds its first general election in 10 years, which would be won by Clement Attlee's Labour Party.",
       "description": "",
-      "sourceUrl": "https://en.wikipedia.org/wiki/United_Kingdom"
+      "sourceUrl": "https://en.wikipedia.org/wiki/1945_United_Kingdom_general_election"
     },
     {
       "m": 7,
@@ -78956,7 +78996,7 @@
       "year": 1943,
       "title": "World War II: German forces begin a massive offensive against the Soviet Union at the Battle of Kursk, also known as Operation Citadel.",
       "description": "",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Soviet_Union"
+      "sourceUrl": "https://en.wikipedia.org/wiki/Battle_of_Kursk"
     },
     {
       "m": 7,
@@ -81692,7 +81732,7 @@
       "year": 988,
       "title": "The Norse King Glúniairn recognises Máel Sechnaill mac Domnaill, High King of Ireland, and agrees to pay taxes and accept Brehon Law; the event is considered to be the founding of the city of Dublin.",
       "description": "",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Gl%C3%BAniairn"
+      "sourceUrl": "https://en.wikipedia.org/wiki/AD_988"
     },
     {
       "m": 7,
@@ -82508,7 +82548,7 @@
       "year": 1913,
       "title": "The Second Revolution breaks out against the Beiyang government, as Li Liejun proclaims Jiangxi independent from the Republic of China.",
       "description": "",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Second_Revolution_(Republic_of_China)"
+      "sourceUrl": "https://en.wikipedia.org/wiki/Second_Revolution_(in_China)"
     },
     {
       "m": 7,
@@ -90797,6 +90837,14 @@
       "title": "Mark Antony wins a final cavalry battle against Octavian in the battle of Alexandria, but his infantry is defeated and the next day his fleet and troops start to desert to Octavian.",
       "description": "",
       "sourceUrl": "https://en.wikipedia.org/wiki/Mark_Antony"
+    },
+    {
+      "m": 7,
+      "d": 31,
+      "year": 2022,
+      "title": "Al-Qaeda leader Ayman al-Zawahiri is killed in a US drone strike in his compound in Kabul, Afghanistan.",
+      "description": "",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Al-Qaeda"
     },
     {
       "m": 7,
@@ -116177,22 +116225,6 @@
     {
       "m": 9,
       "d": 21,
-      "year": 2001,
-      "title": "America: A Tribute to Heroes is broadcast by over 35 network and cable channels, raising over $200 million for the victims of the September 11 attacks.",
-      "description": "",
-      "sourceUrl": "https://en.wikipedia.org/wiki/America%3A_A_Tribute_to_Heroes"
-    },
-    {
-      "m": 9,
-      "d": 21,
-      "year": 2001,
-      "title": "Ross Parker is murdered in Peterborough, England, by a gang of ten British Pakistani youths.",
-      "description": "",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Murder_of_Ross_Parker"
-    },
-    {
-      "m": 9,
-      "d": 21,
       "year": 1999,
       "title": "The 7.7-magnitude Chi-Chi earthquake strikes central Taiwan, killing 2,400 people.",
       "description": "",
@@ -116338,7 +116370,7 @@
       "m": 9,
       "d": 21,
       "year": 1964,
-      "title": "The North American XB-70 Valkyrie, the world's fastest bomber, makes its maiden flight from Palmdale, California.",
+      "title": "The North American XB-70 Valkyrie, the world's fastest bomber, makes its maiden flight from Palmdale, California.[citation needed ]",
       "description": "",
       "sourceUrl": "https://en.wikipedia.org/wiki/North_American_XB-70_Valkyrie"
     },
@@ -116354,7 +116386,7 @@
       "m": 9,
       "d": 21,
       "year": 1953,
-      "title": "Lieutenant No Kum-sok, a North Korean pilot, defects to South Korea with his jet fighter.",
+      "title": "Lieutenant No Kum-sok, a North Korean pilot, defects to South Korea with his jet fighter.[citation needed ]",
       "description": "",
       "sourceUrl": "https://en.wikipedia.org/wiki/No_Kum-sok"
     },
@@ -116370,7 +116402,7 @@
       "m": 9,
       "d": 21,
       "year": 1942,
-      "title": "The Holocaust in Ukraine: In Dunaivtsi, Ukraine, Nazis murder 2,588 Jews.",
+      "title": "The Holocaust in Ukraine: In Dunaivtsi, Ukraine, Nazis murder 2,588 Jews.[citation needed ]",
       "description": "",
       "sourceUrl": "https://en.wikipedia.org/wiki/Dunaivtsi"
     },
@@ -119173,6 +119205,14 @@
       "title": "Oscar I of Sweden–Norway is crowned king of Sweden.",
       "description": "",
       "sourceUrl": "https://en.wikipedia.org/wiki/Oscar_I_of_Sweden"
+    },
+    {
+      "m": 9,
+      "d": 28,
+      "year": 1823,
+      "title": "Cardinal Annibale della Genga is elected Pope and takes the name Leo XII.",
+      "description": "",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Cardinal_(Catholic_Church)"
     },
     {
       "m": 9,
@@ -140004,7 +140044,7 @@
       "year": 2017,
       "title": "A gunman kills four people and injures 12 others during a shooting spree across Rancho Tehama, California. He had earlier murdered his wife in their home.",
       "description": "",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Rancho_Tehama_shootings"
+      "sourceUrl": "https://en.wikipedia.org/wiki/2017_Rancho_Tehama_shootings"
     },
     {
       "m": 11,
@@ -140741,6 +140781,14 @@
       "title": "The first part of the Saint Petersburg Metro is opened.",
       "description": "",
       "sourceUrl": "https://en.wikipedia.org/wiki/Saint_Petersburg_Metro"
+    },
+    {
+      "m": 11,
+      "d": 15,
+      "year": 1955,
+      "title": "The Liberal Democratic Party, one of its eventual governing parties in Japan, was formed through a merger with the Liberal and Japan Democratic parties.",
+      "description": "",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Liberal_Democratic_Party_(Japan)"
     },
     {
       "m": 11,
@@ -144042,7 +144090,7 @@
       "m": 11,
       "d": 23,
       "year": 2019,
-      "title": "The last Sumatran rhinoceros in Malaysia, Imam, dies, making the species officially extinct in the country.",
+      "title": "The last Sumatran rhinoceros in Malaysia, Iman, dies, making the species officially extinct in the country.",
       "description": "",
       "sourceUrl": "https://en.wikipedia.org/wiki/Sumatran_rhinoceros"
     },
@@ -148386,7 +148434,7 @@
       "m": 12,
       "d": 2,
       "year": 1908,
-      "title": "Puyi becomes Emperor of China at the age of two.",
+      "title": "Puyi becomes the last Emperor of China at the age of two.",
       "description": "",
       "sourceUrl": "https://en.wikipedia.org/wiki/Puyi"
     },
@@ -148538,7 +148586,7 @@
       "m": 12,
       "d": 3,
       "year": 2024,
-      "title": "Martial law is declared in South Korea.",
+      "title": "A controversial martial law is declared in South Korea by President of South Korea Yoon Suk Yeol, before being lifted hours later amidst public backlash and a motion unanimously passed by the National Assembly.",
       "description": "",
       "sourceUrl": "https://en.wikipedia.org/wiki/2024_South_Korean_martial_law_crisis"
     },
@@ -148557,6 +148605,14 @@
       "title": "Massive power outage after Moore County substation attack that leaves 45,000 people without power for five days, leading to an FBI probe.",
       "description": "",
       "sourceUrl": "https://en.wikipedia.org/wiki/2022_Moore_County_substation_attack"
+    },
+    {
+      "m": 12,
+      "d": 3,
+      "year": 2015,
+      "title": "The European Space Agency launches the LISA Pathfinder from the Guiana Space Centre to test technology for observing gravitational waves from space.",
+      "description": "",
+      "sourceUrl": "https://en.wikipedia.org/wiki/European_Space_Agency"
     },
     {
       "m": 12,
@@ -148610,7 +148666,7 @@
       "m": 12,
       "d": 3,
       "year": 1999,
-      "title": "In Worcester, Massachusetts, firefighters responded to a fire at the Worcester Cold Storage and Warehouse Co. facility, which takes the lives of 6 firefighters.",
+      "title": "In Worcester, Massachusetts, firefighters responded to a fire at the Worcester Cold Storage and Warehouse Co. facility, which takes the lives of six firefighters.",
       "description": "",
       "sourceUrl": "https://en.wikipedia.org/wiki/Worcester%2C_Massachusetts"
     },
@@ -148842,7 +148898,7 @@
       "m": 12,
       "d": 3,
       "year": 1901,
-      "title": "In a State of the Union message, U.S. President Theodore Roosevelt delivers a 20,000-word report to the House of Representatives asking Congress to curb the power of trusts \"within reasonable limits\".  The speech was not delivered in person",
+      "title": "In a State of the Union message, U.S. President Theodore Roosevelt delivers a 20,000-word report to the House of Representatives asking Congress to curb the power of trusts \"within reasonable limits\". The speech was not delivered in person.",
       "description": "",
       "sourceUrl": "https://en.wikipedia.org/wiki/1901_State_of_the_Union_Address"
     },
@@ -148994,7 +149050,7 @@
       "m": 12,
       "d": 4,
       "year": 2006,
-      "title": "Six black youths assault a white teenager in Jena, Louisiana.",
+      "title": "Six black teenagers assault a white teenager in Jena, Louisiana.",
       "description": "",
       "sourceUrl": "https://en.wikipedia.org/wiki/Jena_Six"
     },
@@ -149074,7 +149130,7 @@
       "m": 12,
       "d": 4,
       "year": 1982,
-      "title": "The China adopts its current constitution.",
+      "title": "China adopts its current constitution.",
       "description": "",
       "sourceUrl": "https://en.wikipedia.org/wiki/China"
     },
@@ -150002,7 +150058,7 @@
       "m": 12,
       "d": 6,
       "year": 1995,
-      "title": "The United States Food and Drug Administration approves Saquinavir, the first protease inhibitor to treat HIV/AIDS. Within 2 years of its approval, annual deaths from AIDS in the United States fall from over 50,000 to approximately 18,000.",
+      "title": "The United States Food and Drug Administration approves Saquinavir, the first protease inhibitor to treat HIV/AIDS. Within two years of its approval, annual deaths from AIDS in the United States fall from over 50,000 to approximately 18,000",
       "description": "",
       "sourceUrl": "https://en.wikipedia.org/wiki/Food_and_Drug_Administration"
     },
@@ -150802,7 +150858,7 @@
       "m": 12,
       "d": 8,
       "year": 1988,
-      "title": "A United States Air Force A-10 Thunderbolt II crashes into an apartment complex in Remscheid, Germany, killing five people and injuring 50 others.",
+      "title": "A United States Air Force A-10 Thunderbolt II crashes into an apartment complex in Remscheid, Germany, killing six people and injuring 50 others.",
       "description": "",
       "sourceUrl": "https://en.wikipedia.org/wiki/United_States_Air_Force"
     },
@@ -151021,6 +151077,14 @@
       "title": "Ahmad ibn Abi Jum'ah writes his Oran fatwa, arguing for the relaxation of Islamic law requirements for the forcibly converted Muslims in Spain.",
       "description": "",
       "sourceUrl": "https://en.wikipedia.org/wiki/Ahmad_ibn_Abi_Jum'ah"
+    },
+    {
+      "m": 12,
+      "d": 8,
+      "year": 1427,
+      "title": "The peace of Frankfurt ends the Mainz-Hessian War of 1427.",
+      "description": "",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Mainz-Hessian_War"
     },
     {
       "m": 12,
@@ -151330,7 +151394,7 @@
       "m": 12,
       "d": 9,
       "year": 1917,
-      "title": "World War I: Field Marshal Allenby captures Jerusalem from the Ottoman Empire.",
+      "title": "World War I: Field Marshal Allenby captures Jerusalem from the Ottoman Empire, ending 401 years of Ottoman occupation.",
       "description": "",
       "sourceUrl": "https://en.wikipedia.org/wiki/World_War_I"
     },
@@ -151341,6 +151405,14 @@
       "title": "World War I: The Kingdom of Romania signs the Armistice of Focșani with the Central Powers.",
       "description": "",
       "sourceUrl": "https://en.wikipedia.org/wiki/Kingdom_of_Romania"
+    },
+    {
+      "m": 12,
+      "d": 9,
+      "year": 1914,
+      "title": "World War I: The British-Indian army defeats the Turkish army in the battle of Qurna and successfully captures the town.",
+      "description": "",
+      "sourceUrl": "https://en.wikipedia.org/wiki/World_War_I"
     },
     {
       "m": 12,
@@ -151394,9 +151466,9 @@
       "m": 12,
       "d": 9,
       "year": 1856,
-      "title": "The Iranian city of Bushehr surrenders to occupying British forces.",
+      "title": "During the Anglo-Persian War, the Iranian city of Bushehr surrenders to occupying British forces.",
       "description": "",
-      "sourceUrl": "https://en.wikipedia.org/wiki/Iran"
+      "sourceUrl": "https://en.wikipedia.org/wiki/Anglo-Persian_War"
     },
     {
       "m": 12,
@@ -151441,6 +151513,14 @@
     {
       "m": 12,
       "d": 9,
+      "year": 1714,
+      "title": "The Ottoman Empire starts the Ottoman–Venetian War of 1714–1718, accusing the Republic of Venice of alleged piracy and support of the Montenegrin independence uprising.",
+      "description": "",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Ottoman_Empire"
+    },
+    {
+      "m": 12,
+      "d": 9,
       "year": 1636,
       "title": "The Qing dynasty of China, led by Emperor Hong Taiji, invades Joseon.",
       "description": "",
@@ -151458,7 +151538,7 @@
       "m": 12,
       "d": 9,
       "year": 1432,
-      "title": "The first battle between the forces of Švitrigaila and Sigismund Kęstutaitis is fought near the town of Oszmiana (Ashmyany), launching the most active phase of the Lithuanian Civil War.",
+      "title": "The first battle between the forces of Švitrigaila and Sigismund Kęstutaitis is fought near the town of Ashmyany, launching the most active phase of the Lithuanian Civil War.",
       "description": "",
       "sourceUrl": "https://en.wikipedia.org/wiki/%C5%A0vitrigaila"
     },
@@ -151897,10 +151977,26 @@
     {
       "m": 12,
       "d": 10,
+      "year": 1446,
+      "title": "The Ottoman army breaks through the Hexamilion wall and starts devastating the Peloponnese.",
+      "description": "",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Siege_of_the_Hexamilion_Wall_(1446)"
+    },
+    {
+      "m": 12,
+      "d": 10,
       "year": 1317,
       "title": "The Nyköping Banquet: Birger, King of Sweden treacherously seizes his two brothers, dukes Valdemar and Erik, who are subsequently starved to death in the dungeon of Nyköping Castle.",
       "description": "",
       "sourceUrl": "https://en.wikipedia.org/wiki/Nyk%C3%B6ping_Banquet"
+    },
+    {
+      "m": 12,
+      "d": 10,
+      "year": 1123,
+      "title": "Bishop Raymond of Barbastro consecrates the church of Sant Climent de Taull. The paintings of the apse of the church are considered a masterpiece of European Romanesque.",
+      "description": "",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Raymond_of_Barbastro"
     },
     {
       "m": 12,
@@ -152081,6 +152177,14 @@
     {
       "m": 12,
       "d": 11,
+      "year": 1981,
+      "title": "Muhammed Ali flights his last professional boxing match.",
+      "description": "",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Muhammad_Ali"
+    },
+    {
+      "m": 12,
+      "d": 11,
       "year": 1980,
       "title": "The Comprehensive Environmental Response, Compensation, and Liability Act (also known as Superfund) is enacted by the U.S. Congress.",
       "description": "",
@@ -152133,6 +152237,14 @@
       "title": "French Upper Volta and French Dahomey gain self-government from France, becoming the Republic of Upper Volta (now Burkina Faso) and the Republic of Dahomey (now Benin), respectively, and joining the French Community.",
       "description": "",
       "sourceUrl": "https://en.wikipedia.org/wiki/French_Upper_Volta"
+    },
+    {
+      "m": 12,
+      "d": 11,
+      "year": 1951,
+      "title": "Joe DiMaggio announces his retirement from major league baseball.",
+      "description": "",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Joe_DiMaggio"
     },
     {
       "m": 12,
@@ -152349,6 +152461,14 @@
       "title": "A surprise attack by forces under the command of Charles Emmanuel I, Duke of Savoy, and his brother-in-law, Philip III of Spain, is repelled by the citizens of Geneva. (Commemorated annually by the Fête de l'Escalade.)",
       "description": "",
       "sourceUrl": "https://en.wikipedia.org/wiki/Charles_Emmanuel_I"
+    },
+    {
+      "m": 12,
+      "d": 11,
+      "year": 1474,
+      "title": "Isabella of Castile claims the Castilian crown upon death of her half-brother Henry IV of Castile, resulting in the war of the Castilian Succession with Henry's daughter Joanna la Beltraneja.",
+      "description": "",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Isabella_I_of_Castile"
     },
     {
       "m": 12,
@@ -152657,10 +152777,26 @@
     {
       "m": 12,
       "d": 12,
+      "year": 1653,
+      "title": "After conflict and infighting, the members of Barebone's Parliament resign their authority.",
+      "description": "",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Barebone's_Parliament"
+    },
+    {
+      "m": 12,
+      "d": 12,
       "year": 1388,
       "title": "Maria of Enghien sells the lordship of Argos and Nauplia to the Republic of Venice.",
       "description": "",
       "sourceUrl": "https://en.wikipedia.org/wiki/Maria_of_Enghien%2C_Lady_of_Argos_and_Nauplia"
+    },
+    {
+      "m": 12,
+      "d": 12,
+      "year": 1254,
+      "title": "Election of pope Alexander IV following the death of pope Innocent IV a couple of days prior.",
+      "description": "",
+      "sourceUrl": "https://en.wikipedia.org/wiki/1254_papal_election"
     },
     {
       "m": 12,
@@ -152961,6 +153097,14 @@
     {
       "m": 12,
       "d": 13,
+      "year": 1570,
+      "title": "The Treaty of Stettin ends the Northern Seven Years' War and stipulates among other things a peace treaty between Denmark and Sweden. This results in over forty years of peace in Scandinavia, the longest period in the two centuries followin",
+      "description": "",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Treaty_of_Stettin_(1570)"
+    },
+    {
+      "m": 12,
+      "d": 13,
       "year": 1545,
       "title": "The Council of Trent begins as the embodiment of the Counter-Reformation.",
       "description": "",
@@ -152973,6 +153117,14 @@
       "title": "Saint Celestine V resigns the papacy after only five months to return to his previous life as an ascetic hermit.",
       "description": "",
       "sourceUrl": "https://en.wikipedia.org/wiki/Pope_Celestine_V"
+    },
+    {
+      "m": 12,
+      "d": 13,
+      "year": 1250,
+      "title": "The death of emperor Frederick II results in the Great Interregnum of the Holy Roman Empire, that lasts until the election of count Rudolf of Habsburg.",
+      "description": "",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Frederick_II%2C_Holy_Roman_Emperor"
     },
     {
       "m": 12,
@@ -153385,10 +153537,26 @@
     {
       "m": 12,
       "d": 14,
+      "year": 1482,
+      "title": "The treaty of Münsingen reunites the county of Württemberg after forty years of division.",
+      "description": "",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Treaty_of_M%C3%BCnsingen"
+    },
+    {
+      "m": 12,
+      "d": 14,
       "year": 1287,
       "title": "St. Lucia's flood: The Zuiderzee sea wall in the Netherlands collapses, killing over 50,000 people.",
       "description": "",
       "sourceUrl": "https://en.wikipedia.org/wiki/St._Lucia's_flood"
+    },
+    {
+      "m": 12,
+      "d": 14,
+      "year": 969,
+      "title": "The emirate of Aleppo becomes a protectorate of the Byzantine Empire following the treaty of Safar.",
+      "description": "",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Aleppo"
     },
     {
       "m": 12,
@@ -156866,7 +157034,7 @@
       "m": 12,
       "d": 23,
       "year": 1823,
-      "title": "The poem \"Account of a Visit from St. Nicholas,\" also known as \"'Twas the Night Before Christmas,\" is published anonymously in the Troy Sentinel.",
+      "title": "The poem \"Account of a Visit from St. Nicholas\", also known as \"'Twas the Night Before Christmas\", is published anonymously in the Troy Sentinel.",
       "description": "",
       "sourceUrl": "https://en.wikipedia.org/wiki/A_Visit_from_St._Nicholas"
     },
